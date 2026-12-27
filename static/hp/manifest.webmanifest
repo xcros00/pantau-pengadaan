@@ -1,0 +1,12 @@
+{
+  "name": "Pantau Pengadaan",
+  "short_name": "Pantau",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#0f4c5c",
+  "lang": "id",
+  "icons": [
+    { "src": "../app-logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

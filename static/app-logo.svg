@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Pantau Pengadaan">
+  <rect width="64" height="64" rx="16" fill="#0F4C5C"/>
+  <rect x="15" y="11" width="27" height="36" rx="4" fill="none" stroke="#F4FBFC" stroke-width="3"/>
+  <rect x="23" y="8" width="11" height="7" rx="2" fill="#F4FBFC"/>
+  <path d="M22 31.5 28.2 38 40 24" fill="none" stroke="#7ED0C6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="35" y="37" width="15" height="13" rx="2.5" fill="#E0A106"/>
+  <path d="M35 42.5h15" stroke="#0F4C5C" stroke-width="1.6"/>
+</svg>
